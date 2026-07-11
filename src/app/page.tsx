@@ -3,28 +3,34 @@ export default function Home() {
     <div className="container py-16">
       <div className="max-w-3xl mx-auto text-center">
         <h1 className="text-4xl font-bold sm:text-5xl tracking-tight">
-          Open Source Form Backend
+          Open Source Form Backend — Free Alternative to Formspree
         </h1>
         <p className="mt-4 text-lg text-gray-600 max-w-xl mx-auto">
           Self-host your form submissions. No account needed. Just <code className="text-sm bg-gray-100 px-1.5 py-0.5 rounded">POST /api/submit/your-form</code> and you are done.
         </p>
 
+        <p className="mt-4 text-sm text-gray-500 max-w-xl mx-auto">
+          FormBee is a <strong>free, open-source form backend</strong> that replaces Formspree,
+          Formbold, Web3Forms, and other paid form API services. Deploy on Vercel in 2 minutes.
+          Your data stays in your own Redis database.
+        </p>
+
         <div className="mt-10 bg-white border rounded-xl p-6 text-left">
-          <h2 className="font-semibold mb-4">Quick Start</h2>
+          <h2 className="font-semibold mb-4">Quick Start — Form Endpoint in 30 Seconds</h2>
           <div className="space-y-3 text-sm">
             <div>
-              <p className="text-gray-500 mb-1">1. Add this HTML to your site:</p>
+              <p className="text-gray-500 mb-1">Add this HTML to your site. That is it.</p>
               <pre className="bg-gray-50 border rounded-lg p-4 overflow-x-auto text-sm">
 {`<form action="https://formbee.vercel.app/api/submit/contact" method="POST">
   &lt;input type="text" name="name" placeholder="Your Name" required /&gt;
   &lt;input type="email" name="email" placeholder="Your Email" required /&gt;
   &lt;textarea name="message" placeholder="Message"&gt;&lt;/textarea&gt;
   &lt;button type="submit"&gt;Send&lt;/button&gt;
-&lt;/form&gt;`}
+&lt;/form>`}
               </pre>
             </div>
             <div>
-              <p className="text-gray-500 mb-1">2. View submissions at:</p>
+              <p className="text-gray-500 mb-1">View submissions in the dashboard:</p>
               <pre className="bg-gray-50 border rounded-lg p-4 text-sm">
                 https://formbee.vercel.app/dashboard?form=contact
               </pre>
@@ -34,17 +40,28 @@ export default function Home() {
 
         <div className="mt-10 grid gap-6 sm:grid-cols-3 text-left">
           <div className="bg-white border rounded-xl p-5">
-            <h3 className="font-semibold">Zero Config</h3>
-            <p className="mt-1 text-sm text-gray-500">Just POST to any endpoint. No SDK, no API key, no setup.</p>
+            <h3 className="font-semibold">Zero Configuration</h3>
+            <p className="mt-1 text-sm text-gray-500">Just POST to any endpoint. No SDK, no API key, no setup. Accepts JSON and form-urlencoded.</p>
           </div>
           <div className="bg-white border rounded-xl p-5">
-            <h3 className="font-semibold">Self-Hosted</h3>
-            <p className="mt-1 text-sm text-gray-500">Deploy on Vercel in 2 minutes. Your data, your control.</p>
+            <h3 className="font-semibold">Self-Hosted Form Backend</h3>
+            <p className="mt-1 text-sm text-gray-500">Deploy on Vercel in 2 minutes. Your data lives in your Upstash Redis — you stay in control.</p>
           </div>
           <div className="bg-white border rounded-xl p-5">
             <h3 className="font-semibold">Free & Open Source</h3>
-            <p className="mt-1 text-sm text-gray-500">MIT license. No hidden limits. Sponsor on GitHub to support.</p>
+            <p className="mt-1 text-sm text-gray-500">MIT license. No hidden limits, no submission caps, no monthly fees. Sponsor on GitHub to support development.</p>
           </div>
+        </div>
+
+        <div className="mt-10 bg-gray-50 border rounded-xl p-6 text-left">
+          <h2 className="font-semibold mb-3">Why FormBee?</h2>
+          <ul className="space-y-2 text-sm text-gray-600">
+            <li><strong>No monthly fees</strong> — Formspree charges $14/month for Pro. FormBee costs $0 on Vercel free tier.</li>
+            <li><strong>No data lock-in</strong> — Your submissions go to your Redis. Export anytime via the REST API.</li>
+            <li><strong>Multiple forms</strong> — Use any form ID: <code className="text-xs bg-gray-200 px-1 rounded">/api/submit/contact</code>, <code className="text-xs bg-gray-200 px-1 rounded">/api/submit/newsletter</code>, <code className="text-xs bg-gray-200 px-1 rounded">/api/submit/feedback</code>.</li>
+            <li><strong>Email notifications</strong> — Get an email when someone submits a form (via Resend free tier).</li>
+            <li><strong>Password-protected dashboard</strong> — View all submissions in a clean table.</li>
+          </ul>
         </div>
 
         <div className="mt-10">
